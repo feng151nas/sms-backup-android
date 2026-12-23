@@ -9,6 +9,8 @@ import java.util.Locale;
 /** 把短信列表生成 CSV（Excel/WPS 可直接打开）和单文件 HTML（带搜索过滤）。 */
 public class Exporter {
 
+    private static final String[] WEEK = {"周日", "周一", "周二", "周三", "周四", "周五", "周六"};
+
     public static String typeName(int t) {
         switch (t) {
             case 1: return "收件";
